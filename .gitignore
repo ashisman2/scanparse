@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+.mypy_cache/
+*.log
+outputs/
+results/
+*.md5
+*.sha256
+# Local OCR/model caches
+.cache/
+.huggingface/
+.surya/
+# Private scans and generated documents
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.docx
+*.json
+*.zip
